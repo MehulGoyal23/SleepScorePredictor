@@ -1,0 +1,25 @@
+{
+  "gender": [
+    "Female",
+    "Male"
+  ],
+  "occupation": [
+    "Accountant",
+    "Doctor",
+    "Engineer",
+    "Lawyer",
+    "Manager",
+    "Nurse",
+    "Sales Representative",
+    "Salesperson",
+    "Scientist",
+    "Software Engineer",
+    "Teacher"
+  ],
+  "bmi": [
+    "Normal",
+    "Normal Weight",
+    "Obese",
+    "Overweight"
+  ]
+}
